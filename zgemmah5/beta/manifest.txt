@@ -1,0 +1,11 @@
+format=1
+model=zgemmah5
+platform=bcm-mips
+channel=beta
+version=0.2.26
+min_version=0.2.26
+package=rafatv-app-0.2.26-zgemmah5.tar.gz
+size=4432037
+sha256=f58e47abf10d47164c090656d252d239abcdfe0e3b928a8bf0f336a3a70a93a0
+released=2026-12-28T23:27:00Z
+commit=2fe5a8dbe97d
